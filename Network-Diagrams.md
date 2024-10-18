@@ -12,7 +12,5 @@
 
 ### **Stemlab-Cyber Topology**
 
-![Stemlab-Cyber-Topology](https://github.com/user-attachments/assets/7a5503a9-fcd0-4cfc-bfb0-7046aa86420a)
-
-
+![Stemlab-Cyber-Topology(1)](https://github.com/user-attachments/assets/1a4754f8-9711-4d6d-a365-0bf15c4720fe)
 
