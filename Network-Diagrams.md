@@ -10,9 +10,10 @@
 
 ### **Stemlab-Cyber Topology**
 
-![Stemlab-Cyber-Topology(2)](https://github.com/user-attachments/assets/0b87f8b3-f715-4efa-9b2c-7cd846fb103b)
+![Stemlab-Cyber-Topology (0)](https://github.com/user-attachments/assets/f0cb099f-60b7-4fab-8da2-4d27602abc96)
 
 
 ### **STEM Lab Rack Diagram**
 
-![WHS STEM Lab Rack Diagram](https://github.com/user-attachments/assets/c1283d10-e916-409f-b04a-0d5d636d09e1)
+![WHS STEM Lab Rack Diagram (0)](https://github.com/user-attachments/assets/53a928bb-30fa-4643-b284-7c144f9d70db)
+
